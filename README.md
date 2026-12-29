@@ -24,3 +24,15 @@ ROADMAP.md        # the full plan
 | 6 | Provider APIs, tools, caching, cost | LLM gateway | 0/5 | TBD | |
 | 7 | RAG ingestion | Ingestion pipeline | 0/5 | TBD | |
 | 8 | Hybrid search, reranking, ACLs | Q&A endpoint with citations | 0/5 | Enterprise RAG | |
+| 9 | Agent patterns, hand-written loop | Agent with 4-5 tools | 0/5 | TBD | |
+| 10 | MCP, agent frameworks, durable state | MCP server + approval step | 0/5 | TBD | |
+| 11 | Evals: retrieval and answers | Eval set + scoring scripts | 0/5 | TBD | |
+| 12 | Agent evals, evals in CI | Eval gate in GitHub Actions | 0/5 | TBD | |
+| 13 | Observability, LLM tracing | Traces + Grafana dashboard | 0/5 | TBD | |
+| 14 | LLM security | Injection tests, output validation | 0/5 | TBD | |
+| 15 | Inference concepts | Model on vLLM | 0/5 | TBD | |
+| 16 | Self-hosting economics, routing | Load test + benchmark | 0/5 | TBD | |
+| 17 | Capstone polish | Design doc, demo video | 0/5 | TBD | |
+| 18 | AI system design | 2 mock interviews | 0/5 | 5 AI designs | |
+| 19 | Design revision, STAR stories | 6-8 stories | Weak areas | Revision | |
+| 20 | Full mock loops | Interviews | Mocks | Mocks | |
